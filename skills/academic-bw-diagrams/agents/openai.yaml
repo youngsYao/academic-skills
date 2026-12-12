@@ -1,0 +1,3 @@
+interface:
+  display_name: "学术黑白框图"
+  short_description: "生成中文管理科学与工程论文的纯黑白技术路线图、对比架构图与决策流程图"

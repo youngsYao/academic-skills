@@ -1,0 +1,23 @@
+[
+  {
+    "output": "slides/P03.jpg",
+    "aspect_ratio": "16:9",
+    "image_size": "2K",
+    "refs": [
+      "slides/P01.jpg",
+      "slides/P02.jpg"
+    ],
+    "prompt": "Generate Slide P03 (16:9, 2K) strictly anchored to the exact visual system of Reference Image 1 (Cover P01) and Reference Image 2 (Body Master P02). Keep the IDENTICAL slanted Beamer top masthead, pure-white card-free open canvas (#FFFFFF), hairline dividers, and slanted bottom footer. ZERO boxed cards, ZERO drop shadows, ZERO origami.\n- Typography (Scheme B): Masthead '厦门大学管理学院' in bold Songti serif; Chinese headings/body/captions in crisp Chinese sans-serif; ALL English text, numbers, indices, and page numbers in classic Times New Roman. Match font sizes naturally to Reference Image 2.\n- Top chapter progress bar (ONLY highlight '模型构建' in bright bold white): '研究背景' · '文献综述' · '模型构建' · '实证分析' · '结论展望'\n- Title: '理论机制传导路径'\n- Layout: Clean horizontal 3-stage open mechanism flow with subtle left color bars and crisp arrows (no heavy borders), with MANDATORY centered figure caption directly below the diagram: '图 1  数智化投入影响供应链韧性的理论传导机制'; followed by a thin horizontal hairline and 2-column concise variable measurement notes.\n- Footer: Left '厦门大学管理学院' | Middle '陈明远 · 供应链韧性研究' | Right '3 / 12' (Times New Roman)."
+  },
+  {
+    "output": "slides/P04.jpg",
+    "aspect_ratio": "16:9",
+    "image_size": "2K",
+    "refs": [
+      "slides/P01.jpg",
+      "slides/P02.jpg",
+      "resource/fig1_event_study.png"
+    ],
+    "prompt": "Generate Slide P04 (16:9, 2K) strictly anchored to the visual system of Reference Image 1 (Cover P01) and Reference Image 2 (Body Master P02), faithfully integrating Reference Image 3 (empirical parallel-trend event study figure) as the focal visual asset. ZERO boxed cards, ZERO heavy drop shadows, ZERO origami.\n- Typography (Scheme B): Masthead '厦门大学管理学院' in bold Songti serif; Chinese headings/bullets/captions in crisp Chinese sans-serif; ALL English text, numbers, figure numbers, p-values, and page numbers in classic Times New Roman. Match font sizes naturally to Reference Image 2.\n- Top chapter progress bar (ONLY highlight '实证分析' in bright bold white): '研究背景' · '文献综述' · '模型构建' · '实证分析' · '结论展望'\n- Title: '动态效应平行趋势检验'\n- Inserted Image Rules (Reference Image 3): Place Reference Image 3 cleanly in the left zone (~58% width), preserving its EXACT original aspect ratio, curves, confidence bands, and axes without cropping or altering data. Blend its white background seamlessly onto the pure-white (#FFFFFF) canvas with no card border. MANDATORY centered figure caption directly below: '图 2  事件研究法动态处理效应估计'.\n- Right zone (separated by a single 1px vertical hairline #DCE2E8): 3 concise scholarly takeaways interpreting pre-trend insignificance, post-shock recovery jump, and persistence.\n- Footer: Left '厦门大学管理学院' | Middle '陈明远 · 供应链韧性研究' | Right '4 / 12' (Times New Roman)."
+  }
+]
